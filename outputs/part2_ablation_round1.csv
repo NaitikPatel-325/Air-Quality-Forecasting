@@ -1,0 +1,9 @@
+,n_features_in_group,val_RMSE,delta_RMSE,val_MAE,RMSE_Nov
+model with 5 groups (reference),58.0,28.71,0.0,16.01,42.41
+- own_24h,24.0,29.61,0.9,16.68,43.81
+- neighbourhood,10.0,28.8,0.09,16.08,42.6
+- network,5.0,29.0,0.29,16.23,42.87
+- longer_history,16.0,28.47,-0.24,15.95,41.76
+- trends,3.0,28.64,-0.07,15.98,42.28
++ calendar (left-out group added back),3.0,28.31,-0.39,15.94,41.74
++ station_level (left-out group added back),2.0,29.52,0.82,16.44,44.03

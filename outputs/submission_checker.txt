@@ -1,0 +1,10 @@
+Running /kaggle/working/outputs/submission/forecast.py on 30 November issue times ...
+
+Call time: median 0.18 s, max 0.23 s
+
+November sanity check over 30 forecasts (NOT a test score):
+  your forecast  RMSE  38.95  MAE  26.38
+  persistence    RMSE  47.81  MAE  31.70
+
+RESULT: OK - format and timing look right.
+
